@@ -22,7 +22,7 @@ A web-based platform for managing college events with dashboard analytics, event
 * Chart.js
 
 ## ▶️ Live demo
-
+https://github.com/Vijaya21441/Smart-Event-Portal/settings/pages
 ## ✨ Author 
 VIJAYA
 
